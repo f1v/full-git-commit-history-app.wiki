@@ -10,9 +10,14 @@ This page is the MVP proposal to full git commit history app
 
 #### MVP Criteria
 
+* Deployed version. (Netlify or GH Pages?)
 * Temporarily remove Chart idea for stretch goal
 * Plug in username + repo and picks up full history
 
 #### Stretch Goals
 
 * Dark/Light mode
+* Decent UI/UX (subjective)
+* Follows Accessibility standards
+* SEO optimization
+* Basic unit tests for components
