@@ -5,7 +5,7 @@ This page is the MVP proposal to full git commit history app
 
 * Plug in a user and it finds all repos that belongs to that user and those repo's commit history
 * Generates a Chart with D3
-* Click on Repo and I forget what it does next
+* Click on Repo and it displays a new page with the Repo name
 * Uses Github OAuth Token
 
 #### MVP Criteria
